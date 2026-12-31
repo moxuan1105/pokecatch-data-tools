@@ -1,0 +1,30 @@
+{
+  "name": "pokecatch-data-tools",
+  "version": "1.0.0",
+  "description": "Offline data extraction and engine adapter for the PokéCatch online guide (cache, data/raw, sim/core/engine.mjs)",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "pokecatch-data": "src/cli.mjs"
+  },
+  "scripts": {
+    "fetch": "node src/cli.mjs fetch",
+    "extract": "node src/cli.mjs extract",
+    "link": "node src/cli.mjs link",
+    "verify": "node src/cli.mjs verify",
+    "sync": "node src/cli.mjs sync",
+    "all": "node src/cli.mjs all"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "pokecatch",
+    "data-extraction",
+    "jsdom"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "jsdom": "^31.3.0"
+  }
+}
